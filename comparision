@@ -1,0 +1,21 @@
+Based on the meeting discussion, here is a summary of how GitHub Actions compares with Jenkins and similar tools:
+
+GitHub Actions vs Jenkins:
+
+Both are CI/CD tools that perform similar functions. In Jenkins, you write pipelines using Groovy scripting (declarative or scripted), and you trigger pipelines via webhooks or manual triggers. In GitHub Actions, the pipeline is called a "workflow" and is written in YAML format. The key advantage of GitHub Actions is that since your code already lives in GitHub, the workflows are also stored in the same repository under the .github/workflows folder, meaning there is no need for separate integration between the code repository and the CI/CD tool. Jenkins requires separate setup and integration with your code repository.
+
+GitHub Actions vs Azure Pipelines and similar tools:
+
+The meeting did not specifically discuss Azure Pipelines in detail, but the general point made was that GitHub Actions is an enterprise-level solution backed by Microsoft, which makes it tightly integrated with the GitHub ecosystem. This is a significant advantage over standalone tools that require external configuration.
+
+Key features of GitHub Actions highlighted in the meeting:
+
+Workflows are triggered automatically on events like pushing to the main branch, or manually using the "workflow_dispatch" option, which acts like a manual trigger button.
+
+It supports predefined modules called "actions" available in the GitHub Actions Marketplace. You can call these using the "uses" keyword to integrate with tools like Docker and Kubernetes without writing everything from scratch.
+
+Permissions can be controlled, for example setting workflows to run in read mode.
+
+It supports running multiple commands using the pipe symbol.
+
+In summary, GitHub Actions simplifies the CI/CD process by keeping everything within GitHub itself, reducing the overhead of managing separate tools like Jenkins, while offering similar pipeline functionality with easier integration for cloud-native workflows involving Docker, Kubernetes, and cloud providers like AWS.
