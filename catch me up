@@ -1,0 +1,21 @@
+Here is a summary of this meeting:
+
+The meeting is titled "Extra 10 Project with GITHUB Action Demo By Subhranil Raha." Subhranil Raha is the main presenter, walking participants through a project that involves Docker, Kubernetes, Terraform, and GitHub Actions.
+
+Key topics covered:
+
+Project Architecture: Subhranil explained a multi-service application with three components: a frontend, backend, and database. These are managed using docker-compose, where the startup order matters (database first, then backend, then frontend).
+
+Kubernetes Setup: The project has a Kubernetes folder with two subfolders, "base" and "overlays." The base folder contains deployments and services for each component, while the overlays folder holds environment-specific configurations for staging and production, using a tool called Kustomize.
+
+Terraform: A Terraform folder was shown, which stores two images in an AWS ECR repository. Building and pushing images to GitHub Actions using OpenID Connect (OIDC) was mentioned as a homework task.
+
+GitHub Actions: Subhranil demonstrated how to create a GitHub Actions workflow by adding a .github/workflows folder to the project repository. He walked through a sample YAML file (hello.yaml), explaining triggers like push to the main branch and workflow_dispatch (a manual trigger button). Permissions were set to read mode.
+
+Comparison with Jenkins: A participant (Shubhendu Sharma) asked how GitHub Actions compares to Jenkins. Vikas from CloudDevOpsHub clarified that the Jenkins pipeline is equivalent to a GitHub Actions workflow, and since the code and workflows both live in GitHub, they are already integrated without needing external setup.
+
+Docker and Kubernetes Integration: Subhranil explained that Docker and Kubernetes can be integrated into GitHub Actions workflows using predefined actions from the GitHub Actions Marketplace, called via the "uses" keyword.
+
+Git Commands: Toward the end, Subhranil demonstrated adding and committing files using Git commands, with some minor troubleshooting help from participants.
+
+Overall, the session was a hands-on demo introducing GitHub Actions as a CI/CD tool within a full-stack DevOps project.
