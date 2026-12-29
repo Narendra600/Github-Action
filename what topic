@@ -1,0 +1,24 @@
+Here is a summary of the topics discussed in this meeting:
+
+Introduction and camera participation: The host (Vikas) encouraged all participants to turn on their cameras and introduced the session as the 10th project meeting.
+
+Appreciation of Subhranil Raha: Vikas highlighted Subhranil's LinkedIn profile, noting his consistent work on multiple practical projects and encouraging others to follow his example.
+
+Student success story: A student shared that after four months of training, he secured an interview with an Atlassian client for a DevOps engineer role, after previously being rejected in multiple internal projects.
+
+Kubernetes and resource limitations: Subhranil mentioned having a 12 vCPU limitation on Kubernetes, and Vikas suggested alternative approaches using Ollama on Windows or Mac.
+
+GitHub Actions - Theory: Subhranil presented a detailed overview of GitHub Actions, covering the following points:
+
+What GitHub Actions is and how it compares to Jenkins and GitLab CI
+Key concepts: workflows, jobs, steps, runners, and events
+Differences between "run" and "uses" in workflow files
+Types of events such as push, pull request, schedule, and workflow dispatch
+How jobs run simultaneously while steps run sequentially
+The GitHub Actions Marketplace and available third-party actions
+Security best practice of using full commit SHA instead of version tags for actions in production
+PulseBoard project pipeline: Subhranil introduced the PulseBoard application, explaining the CI/CD pipeline they would build, including pushing code, running tests, building Docker images, deploying to staging, and a manual approval step before production deployment.
+
+Practical session preparation: Subhranil asked participants to fork his public GitHub repository to follow along with the hands-on demo.
+
+Discussion on run vs uses: A participant (Shubhendu) asked for clarification on the difference between "run" and "uses" in GitHub Actions, which Subhranil explained in detail.
