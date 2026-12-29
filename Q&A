@@ -1,0 +1,25 @@
+Here are scenario-based questions and answers based on the session:
+
+Q1: What happens when you push code to the main branch in GitHub Actions?
+A: When code is pushed to the main branch, the GitHub Actions workflow is automatically triggered. It runs the defined jobs such as backend, frontend, and Terraform checks without any manual intervention.
+
+Q2: How is GitHub Actions different from Jenkins?
+A: In Jenkins, you write Groovy-based declarative or scripted pipelines and need to set up webhooks for triggering. In GitHub Actions, the pipeline becomes a workflow written in YAML, and since the code and workflow both live in GitHub, they are already integrated with no extra setup needed.
+
+Q3: What is the purpose of workflow_dispatch in GitHub Actions?
+A: workflow_dispatch acts like a manual trigger button. It allows you to run the workflow manually from the GitHub interface instead of waiting for a push or pull request event.
+
+Q4: Why is dependency caching used in the CI workflow?
+A: When a workflow installs packages repeatedly on every run, it takes a lot of time. By using dependency caching, the packages are stored after the first run, and subsequent runs use the cached version, saving significant time.
+
+Q5: What is the role of the needs keyword in GitHub Actions?
+A: The needs keyword defines job dependencies. For example, if the integration job must complete before the backend job starts, you declare it using needs so that jobs run in the correct order.
+
+Q6: How does GitHub Actions integrate with Docker and Kubernetes?
+A: GitHub Actions has a Marketplace where predefined actions for Docker and Kubernetes are available. You can call these actions in your workflow using the uses keyword, which pulls in the required functionality without writing everything from scratch.
+
+Q7: What is the base and overlays structure in the Kubernetes folder?
+A: The base folder contains common configurations like deployments and services for frontend and backend. The overlays folder contains only environment-specific differences, such as staging and production settings, using a tool called Kustomize, so files are not duplicated.
+
+Q8: Why does order matter in docker-compose.yml?
+A: The backend waits until the database is healthy before starting, and the frontend waits for the backend. This ensures services start in the correct sequence and do not fail due to missing dependencies.
