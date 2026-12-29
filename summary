@@ -1,0 +1,23 @@
+Here is a summary of the session based on the available context:
+
+The session was led by Subhranil Raha and focused on an "Extra 10 Project with GitHub Actions Demo." The key topics covered were:
+
+Project Architecture Overview:
+Subhranil walked through the overall structure of the project, which includes three main components - a frontend, a backend, and a database. He explained how Docker and Kubernetes are used to manage these services. The application includes health checks so that Docker and Kubernetes can monitor whether each service is running properly.
+
+Docker Compose:
+He explained the docker-compose.yml file, which runs all three services on a local laptop. He emphasized that the order of services matters - the backend waits for the database to be healthy before starting, and the frontend waits for the backend to be ready.
+
+Kubernetes Setup:
+Subhranil showed the Kubernetes folder, which is organized into two parts - "base" and "overlays." The base folder contains common deployment and service configurations for the frontend and backend. The overlays folder holds environment-specific configurations for staging and production. He mentioned the use of a tool called "Customize" (likely Kustomize) to avoid duplicating files, and noted that sensitive information like database passwords are not stored there.
+
+Terraform:
+He briefly covered the Terraform folder, mentioning that it manages two images stored in AWS ECR (Elastic Container Registry). He noted that building and pushing images to ECR using GitHub Actions with OIDC (OpenID Connect) was assigned as homework.
+
+GitHub Actions:
+Subhranil began introducing GitHub Actions by showing how to set up the .github/workflows folder in a repository. He started creating a workflow YAML file and pasted an initial Hello YAML example to explain the structure step by step.
+
+Audience Interaction:
+A participant named Shubhendu Sharma asked about an architecture diagram specifically for GitHub Actions. Subhranil acknowledged the question and indicated he would explain the GitHub Actions workflow step by step going forward.
+
+Overall, the session laid the groundwork for understanding the project structure before diving deeper into GitHub Actions automation.
