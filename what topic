@@ -22,3 +22,16 @@ PulseBoard project pipeline: Subhranil introduced the PulseBoard application, ex
 Practical session preparation: Subhranil asked participants to fork his public GitHub repository to follow along with the hands-on demo.
 
 Discussion on run vs uses: A participant (Shubhendu) asked for clarification on the difference between "run" and "uses" in GitHub Actions, which Subhranil explained in detail.
+
+
+Here is a step by step summary of what was discussed about GitHub Actions in the meeting:
+
+Introduction to GitHub Actions folder structure: Subhranil Raha explained that GitHub Actions requires a specific folder structure in your repository. The folder must be named .GITHUB/workflows for GitHub to recognize and use it. At the time of the demo, this folder did not yet exist in the project, and he was about to create one.
+
+Planned workflow creation: Subhranil mentioned that they would be creating a GitHub Actions workflow in the project, and attendees were encouraged to follow along.
+
+OIDC integration as homework: Subhranil discussed that as a homework task, participants would need to push Docker images to AWS ECR using GitHub Actions, and this would be planned using OIDC (OpenID Connect). This was described as an advanced step to be done after the session.
+
+Connection to the overall project: GitHub Actions was discussed in the context of automating the deployment pipeline for a project that includes a frontend, backend, and database. The workflow would eventually handle building and pushing Docker images stored in AWS ECR repositories.
+
+That is the extent of what was covered about GitHub Actions in the available meeting context. Deeper step by step workflow details may have been discussed later in the meeting but are not captured in the provided transcript.
