@@ -1,0 +1,22 @@
+Here is a step-by-step explanation of how the connection between two repositories was set up using a PAT (Personal Access Token) in the session:
+
+Step 1 - Generate PAT Token:
+First, a PAT token was generated. During this process, permissions were configured by selecting "Read and Write" access under the content section. Once the permissions were set, the token was generated and copied to a notepad for safe keeping.
+
+Step 2 - Go to Repository Settings:
+After generating the token, the next step was to open the Demo Repository and navigate to its Settings section.
+
+Step 3 - Add Secret Variable:
+Inside the Settings, go to the "Secrets and Variables" section (it appears near the last or second-to-last option in the menu). From there, click on "Actions" and then go to "Repository Secrets."
+
+Step 4 - Save the Token as a Secret:
+In the Repository Secrets section, a new secret was created by giving it a name and then pasting the copied PAT token as the secret value. After that, click Save.
+
+Step 5 - Connect the Two Repositories:
+The purpose of this entire process was to allow one repository to securely communicate with another. The PAT token was generated from one repository, and that token was then stored as a secret in the Demo repository. This way, the Demo repository received the necessary permission to interact with the other repository.
+
+Step 6 - Update Workflow Files:
+After setting up the secret, three files were opened and edited - the CI file, the CD/CI app file, and the Deployment file. In specific line numbers within these files, the cloud/placeholder name was replaced with the actual user name (in the demo, "Vikas" was used). The Deployment file, which is also referred to as the workflow file, was updated at line number 18 as well.
+
+Summary:
+The whole process involved generating a PAT token with content read/write permission, storing it as a secret in the target repository, and then referencing it in the workflow/deployment files so that the GitHub Actions pipeline could securely connect and operate between the two repositories.
