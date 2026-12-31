@@ -1,0 +1,19 @@
+Here are scenario-based questions and answers based on the last 40 minutes of the session:
+
+Q1: Why do we generate a Personal Access Token (PAT) and store it as a GitHub Secret?
+A: The PAT is generated to give permission (read/write on content) to access the repository. It is then stored as a GitHub Secret in the repository settings under Actions so that the pipeline can securely use it without exposing credentials in the code.
+
+Q2: If your GitHub Actions pipeline turns green, what does that mean?
+A: It means the pipeline ran successfully. The workflow was triggered, it checked out the code, built the Docker image, and completed all defined steps without errors.
+
+Q3: In an interview, if asked how you wrote the GitHub Actions workflow code, what would you say?
+A: GitHub provides ready-made workflow templates under the Actions tab. You select a template based on your requirement (Docker build, deployment, security, etc.), click Configure, and get 70-90% of the code ready. You then customize the remaining 10-30% based on your specific needs like cluster name, location, and environment variables.
+
+Q4: What are the most important keywords in a GitHub Actions workflow file?
+A: The key keywords are: name (what the workflow is called), on (when it will trigger), jobs (what tasks will run), steps (individual actions within a job), permissions (read/write access), and environment variables (project location, cluster name, etc.).
+
+Q5: If you do not have a paid cloud environment, how can you still run Kubernetes commands for free?
+A: You can use Google Cloud Shell, which is a browser-based terminal provided by Google Cloud at no charge. It gives you a VM to run commands and interact with your GKE cluster without setting up anything locally. Alternatively, you can use WSL (Windows Subsystem for Linux) on your laptop.
+
+Q6: After the pipeline runs successfully, where does the built artifact go?
+A: The Docker image (artifact) gets pushed to GitHub Container Registry (GHCR) and appears under the Packages section of your GitHub account.
