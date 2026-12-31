@@ -42,3 +42,33 @@ Discussion on Code Templates: There was a brief discussion on where to find work
 Build and Docker: Vikas briefly mentioned that the build and update code in the workflow is related to Docker, specifically for building and updating Docker images.
 
 Overall, the session was a hands-on walkthrough of setting up a GitHub Actions CI/CD pipeline with Kubernetes deployment, using secrets for secure authentication.
+
+
+
+Here is a summary of the GitHub Actions CI/CD pipeline and PAT (Personal Access Token) connection settings covered in the session:
+
+PAT Token Setup:
+A Personal Access Token (PAT) was generated with specific permissions. Under "Add Permission," Read and Write access was selected, particularly for Contents (read and write). After generating the token, it was copied and saved securely in a notepad.
+
+GitHub Secret Configuration:
+The generated PAT token was then stored as a GitHub Secret inside the demo repository. Steps followed were: Go to the repository Settings, Navigate to Secrets and Variables section, Click on Actions, Then go to Repository Secrets, Create a new secret by giving it a name and pasting the copied PAT token, and finally click Save.
+
+This was done so that the pipeline can securely access the token without exposing it directly in the code.
+
+File Changes for CI/CD:
+Three files were modified before running the pipeline:
+
+The CI app file (around line 1) - updated with the user's name replacing "CLOUD."
+The Deployment file (around line 18) - similarly updated with the user's name.
+The GitHub Workflows file - this is the main pipeline/workflow file where all CI/CD instructions are written (similar to Jenkinsfile/Groovy file).
+GitHub Actions Workflow Template:
+Instead of writing code from scratch, GitHub provides ready-made workflow templates. Under Actions, clicking "New Workflow" shows suggested templates for Docker builds, deployments, security, continuous integration, and automation. Users select a relevant template, configure it (around 20-30% customization needed), and the rest is ready to use.
+
+Key keywords explained in the workflow file:
+
+name: Name of the workflow
+on: When/what triggers the workflow
+jobs: What jobs to execute and on which environment
+permissions: Read/Write access using the token
+steps: Actions like checkout code, build, push, deploy
+After completing all settings, several participants (Mithun, Kiran, Subhranil, Rita, Ravi) confirmed their pipelines turned green, meaning the CI/CD pipeline ran successfully.
