@@ -20,3 +20,25 @@ After setting up the secret, three files were opened and edited - the CI file, t
 
 Summary:
 The whole process involved generating a PAT token with content read/write permission, storing it as a secret in the target repository, and then referencing it in the workflow/deployment files so that the GitHub Actions pipeline could securely connect and operate between the two repositories.
+
+
+
+Here is a summary of the last 30 minutes of the session:
+
+The session focused on setting up GitHub Actions with CI/CD pipeline for a demo project. Here are the key activities covered:
+
+Token Generation and Secrets Setup: Vikas guided participants to generate a Personal Access Token (PAT) with read and write permissions for content. This token was then saved as a repository secret in the demo repo under Settings > Secrets and Variables > Actions > Repository Secrets.
+
+Why Secrets Were Used: Vikas explained this as a potential interview question. The PAT was generated, given the necessary permissions, and then stored as a secret in the demo repository so the GitHub Actions workflow could securely access it.
+
+File Changes: Participants were instructed to open three files and make changes by replacing the placeholder name "CLOUD" with their own name. The files included the CI file (city/app), the deployment file (line number 18 in the Kubernetes deployment file), and the GitHub workflow file.
+
+GitHub Actions Workflow File: Vikas explained that the workflow file (under .github/workflows) is similar to a Jenkins pipeline or Groovy file, where all pipeline instructions are written. Line number 42 was specifically mentioned.
+
+Pipeline Execution: After saving the changes, participants' pipelines started running automatically. Rita confirmed hers showed "in progress." Vikas confirmed this meant the setup was working correctly.
+
+Discussion on Code Templates: There was a brief discussion on where to find workflow code templates. Subhranil pointed out that when you create a repo and go to Actions, GitHub provides starter templates. Others mentioned VS Code and ChatGPT as options, though Vikas indicated these were not the preferred answers.
+
+Build and Docker: Vikas briefly mentioned that the build and update code in the workflow is related to Docker, specifically for building and updating Docker images.
+
+Overall, the session was a hands-on walkthrough of setting up a GitHub Actions CI/CD pipeline with Kubernetes deployment, using secrets for secure authentication.
